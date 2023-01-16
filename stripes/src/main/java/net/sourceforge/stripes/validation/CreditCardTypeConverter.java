@@ -24,12 +24,12 @@ import java.util.Locale;
  * credit card number. This DOES NOT check to see if an actual card with the
  * specified number exists, only that it appears to be a valid card number.</p>
  *
- * <p>
+ *
  * If the credit card number is not valid a single error message will be
  * generated. The error message is a scoped message with a default scope of
- * <tt>converter.creditCard</tt> and name
- * <tt>invalidCreditCard</tt>. As a result error messages will be looked for in
- * the following order:</p>
+ * <pre>converter.creditCard</pre> and name
+ * <pre>invalidCreditCard</pre>. As a result error messages will be looked for in
+ * the following order:
  *
  * <ul>
  * <li>beanClassFQN.fieldName.invalidCreditCard</li>

@@ -26,12 +26,12 @@ import java.util.Locale;
  * work (note that this means in order to use this type converter you must have
  * JavaMail available in your classpath).</p>
  *
- * <p>
+ *
  * If the String cannot be parsed, or it represents a "local" address (one with
  * no @domain) a single error message will be generated. The error message is a
- * scoped message with a default scope of <tt>converter.email</tt> and name
- * <tt>invalidEmail</tt>. As a result error messages will be looked for in the
- * following order:</p>
+ * scoped message with a default scope of <pre>converter.email</pre> and name
+ * <pre>invalidEmail</pre>. As a result error messages will be looked for in the
+ * following order:
  *
  * <ul>
  * <li>beanClassFQN.fieldName.invalidEmail</li>

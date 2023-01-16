@@ -60,7 +60,7 @@ public class CollectionUtil {
      * arrays and zero length arrays, as well as for arrays consisting only of
      * nulls and empty strings.
      * @param arr
-     * @return 
+     * @return
      */
     public static boolean empty(String[] arr) {
         if (arr == null || arr.length == 0) {
@@ -76,15 +76,14 @@ public class CollectionUtil {
     }
 
     /**
-     * <p>
      * Checks to see if an event is applicable given an array of event names.
-     * The array is usually derived from the <tt>on</tt> attribute of one of the
+     * The array is usually derived from the <pre>on</pre> attribute of one of the
      * Stripes annotations (e.g.
      * {@link net.sourceforge.stripes.validation.ValidationMethod}). The array
      * can be composed of <i>positive</i> event names (e.g. {"foo", "bar"}) in
      * which case the event must be contained in the array, or negative event
      * names (e.g. {"!splat", "!whee"}) in which case the event must not be
-     * contained in the array.</p>
+     * contained in the array.
      *
      * <p>
      * Calling this method with a null or zero length array will always return
