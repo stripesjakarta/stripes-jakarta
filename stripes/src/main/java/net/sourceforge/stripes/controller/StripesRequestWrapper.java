@@ -14,7 +14,6 @@
  */
 package net.sourceforge.stripes.controller;
 
-import java.io.BufferedReader;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -277,7 +276,7 @@ public class StripesRequestWrapper extends HttpServletRequestWrapper {
      */
     @Override
     public Enumeration<Locale> getLocales() {
-        List<Locale> list = new ArrayList<Locale>();
+        List<Locale> list = new ArrayList<>();
         list.add(this.locale);
         return Collections.enumeration(list);
     }
@@ -400,7 +399,7 @@ class MergedParameterMap implements Map<String, String[]> {
         Map<String, String[]> multipartParams = null;
         Enumeration<?> names = contentTypeRequestWrapper.getParameterNames();
         if (names != null && names.hasMoreElements()) {
-            multipartParams = new LinkedHashMap<String, String[]>();
+            multipartParams = new LinkedHashMap<>();
             while (names.hasMoreElements()) {
                 String name = (String) names.nextElement();
                 multipartParams.put(name, contentTypeRequestWrapper.getParameterValues(name));
@@ -428,8 +427,10 @@ class MergedParameterMap implements Map<String, String[]> {
     }
 
     public Set<Map.Entry<String, String[]>> entrySet() {
-        Set<Map.Entry<String, String[]>> entries = new LinkedHashSet<Map.Entry<String, String[]>>();
-        for (String key : keySet()) {
+        Set<Map.Entry<String, String[]>> entries = new LinkedHashSet<>();
+        Set<String> keySet = keySet();
+        for (String key : keySet) {
+            if (key == null) continue;
             entries.add(new Entry(key));
         }
         return entries;
@@ -448,7 +449,7 @@ class MergedParameterMap implements Map<String, String[]> {
     }
 
     public Set<String> keySet() {
-        Set<String> merged = new LinkedHashSet<String>();
+        Set<String> merged = new LinkedHashSet<>();
         merged.addAll(uriParams.keySet());
         merged.addAll(getParameterMap().keySet());
         return merged;
@@ -472,7 +473,7 @@ class MergedParameterMap implements Map<String, String[]> {
 
     public Collection<String[]> values() {
         Set<String> keys = keySet();
-        List<String[]> merged = new ArrayList<String[]>(keys.size());
+        List<String[]> merged = new ArrayList<>(keys.size());
         for (String key : keys) {
             merged.add(mergeParameters(getParameterMap().get(key), uriParams.get(key)));
         }
@@ -507,11 +508,11 @@ class MergedParameterMap implements Map<String, String[]> {
      */
     void pushUriParameters(HttpServletRequestWrapper request) {
         if (this.uriParamStack == null) {
-            this.uriParamStack = new Stack<Map<String, String[]>>();
+            this.uriParamStack = new Stack<>();
         }
         Map<String, String[]> map = getUriParameters(request);
         this.uriParamStack.push(this.uriParams);
-        this.uriParams = mergeParameters(new LinkedHashMap<String, String[]>(this.uriParams), map);
+        this.uriParams = mergeParameters(new LinkedHashMap<>(this.uriParams), map);
     }
 
     /**
@@ -567,7 +568,7 @@ class MergedParameterMap implements Map<String, String[]> {
                     }
                     if (value != null) {
                         if (params == null) {
-                            params = new LinkedHashMap<String, String[]>();
+                            params = new LinkedHashMap<>();
                         }
                         String[] values = params.get(name);
                         if (values == null) {
@@ -593,7 +594,7 @@ class MergedParameterMap implements Map<String, String[]> {
     Map<String, String[]> mergeParameters(Map<String, String[]> target, Map<String, String[]> source) {
         // target must not be null and we must not modify source
         if (target == null) {
-            target = new LinkedHashMap<String, String[]>();
+            target = new LinkedHashMap<>();
         }
 
         // nothing to do if source is null or empty
