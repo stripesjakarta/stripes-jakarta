@@ -32,3 +32,5 @@ mvn package
 mvn install
 ```
 
+It will install in the local m2 directory
+
