@@ -6,4 +6,5 @@ target
 .classpath
 *.iml
 .idea
-webtests/tomcat6x
+.vscode/
+*.swp
