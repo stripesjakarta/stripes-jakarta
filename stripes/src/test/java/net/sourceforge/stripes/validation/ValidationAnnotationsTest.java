@@ -55,7 +55,7 @@ public class ValidationAnnotationsTest extends FilterEnabledTestBase implements 
      * Tests that a required field that is also ignored, should be ignored and
      * should not produce a validation error.
      *
-     * @see http://www.stripesframework.org/jira/browse/STS-600
+     * @see STS-600
      */
     @Test(groups = "fast")
     public void testValidateRequiredAndIgnored() throws Exception {
@@ -75,7 +75,7 @@ public class ValidationAnnotationsTest extends FilterEnabledTestBase implements 
     /**
      * Tests that a validation annotation works on a public field.
      *
-     * @see http://www.stripesframework.org/jira/browse/STS-604
+     * @see STS-604
      */
     @Test(groups = "fast")
     public void testValidatePublicField() throws Exception {
@@ -102,7 +102,7 @@ public class ValidationAnnotationsTest extends FilterEnabledTestBase implements 
      * explicitly configured via {@code @Validate(converter)}, where the
      * auto-loaded type converter extends the stock type converter.
      *
-     * @see http://www.stripesframework.org/jira/browse/STS-610
+     * @see STS-610
      */
     @Test(groups = "extensions")
     @SuppressWarnings({"unchecked", "rawtypes"})
@@ -130,7 +130,7 @@ public class ValidationAnnotationsTest extends FilterEnabledTestBase implements 
      * explicitly configured via {@code @Validate(converter)}, where the
      * auto-loaded type converter does not extend the stock type converter.
      *
-     * @see http://www.stripesframework.org/jira/browse/STS-610
+     * @see STS-610
      */
     @SuppressWarnings("unchecked")
     @Test(groups = "extensions")
@@ -162,7 +162,7 @@ public class ValidationAnnotationsTest extends FilterEnabledTestBase implements 
     /**
      * Tests that an empty string encrypted value is bound as null.
      *
-     * @see http://www.stripesframework.org/jira/browse/STS-521
+     * @see STS-521
      */
     @Test(groups = "fast")
     public void testValidateEncryptedEmptyString() throws Exception {

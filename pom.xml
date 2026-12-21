@@ -15,16 +15,15 @@
     <modules>
         <module>stripes</module>
         <module>examples</module>
-        <module>dist</module>
     </modules>
 
     <name>Stripes Parent</name>
-    <url>http://stripesframework.org/</url>
+    <url>https://github.com/stripesjakarta/stripes-jakarta</url>
     <description>Stripes web framework parent project.</description>
 
     <organization>
-        <name>Stripes Framework</name>
-        <url>http://www.stripesframework.org/</url>
+        <name>stripes-jakarta</name>
+        <url>https://github.com/stripesjakarta</url>
     </organization>
 
     <licenses>
@@ -36,19 +35,19 @@
     </licenses>
 
     <scm>
-        <url>https://github.com/StripesFramework/stripes</url>
-        <connection>scm:git:https://github.com/StripesFramework/stripes.git</connection>
-        <developerConnection>scm:git:https://github.com/StripesFramework/stripes.git</developerConnection>
+        <url>https://github.com/stripesjakarta/stripes-jakarta</url>
+        <connection>scm:git:https://github.com/stripesjakarta/stripes-jakarta.git</connection>
+        <developerConnection>scm:git:https://github.com/stripesjakarta/stripes-jakarta.git</developerConnection>
     </scm>
 
     <issueManagement>
-        <system>JIRA</system>
-        <url>https://stripesframework.atlassian.net/projects/STS</url>
+        <system>GitHub Issues</system>
+        <url>https://github.com/stripesjakarta/stripes-jakarta/issues</url>
     </issueManagement>
 
     <ciManagement>
-        <system>Jenkins</system>
-        <url>https://stripesframework.ci.cloudbees.com</url>
+        <system>GitHub Actions</system>
+        <url>https://github.com/stripesjakarta/stripes-jakarta/actions</url>
     </ciManagement>
 
     <repositories>
