@@ -1,0 +1,16 @@
+stripes-jakarta
+Copyright 2026 the stripes-jakarta contributors
+
+This product is a fork of Stripes (https://github.com/StripesFramework/stripes),
+Copyright 2005-2015 Tim Fennell and the Stripes contributors,
+licensed under the Apache License, Version 2.0.
+
+Files of the original Stripes source have been modified by the stripes-jakarta
+project. The original copyright notices are kept in each file.
+
+The class util/Base64.java is derived from the public-domain Base64 class by
+Robert Harder (http://iharder.net/base64).
+
+The class util/Log4JLogger.java is derived from Apache Commons Logging,
+Copyright 2001-2004 The Apache Software Foundation, licensed under the
+Apache License, Version 2.0.
