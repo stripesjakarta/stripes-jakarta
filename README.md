@@ -1,3 +1,5 @@
+[![CI](https://github.com/stripesjakarta/stripes-jakarta/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/stripesjakarta/stripes-jakarta/actions/workflows/ci.yml)
+
 Stripes is a Java web framework with the goal of making Servlet/JSP based web development in Java as easy, intuitive and straight-forward as possible. Stripes has always been guided by the following principles:
 
 * Convention over configuration (CoC)
